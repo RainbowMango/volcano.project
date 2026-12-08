@@ -1,9 +1,6 @@
 # .project metadata for Volcano
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Add adopters list (ADOPTERS.md)
-# TODO: Add package_managers if distributed via registries
-
 schema_version: "1.0.0"
 slug: "volcano"
 name: "Volcano"
@@ -28,14 +25,18 @@ website: "https://volcano.sh/"
 
 artwork: "https://github.com/cncf/artwork/tree/main/projects/volcano"
 
-# TODO: Add ADOPTERS.md if your project tracks adopters
-# adopters:
-#   path: "https://github.com/volcano-sh/volcano/blob/master/ADOPTERS.md"
+adopters:
+  path: "https://github.com/volcano-sh/community/blob/master/adopters.md"
 
-
-# TODO: Add package manager identifiers if your project is distributed via registries
-# package_managers:
-#   docker: "volcano-sh/volcano"
+package_managers:
+  docker:
+    - "volcanosh/vc-scheduler"
+    - "volcanosh/vc-controller-manager"
+    - "volcanosh/vc-webhook-manager"
+    - "volcanosh/vc-agent"
+    - "volcanosh/vc-agent-scheduler"
+    - "volcanosh/vc-hypernode-controller-manager"
+  helm: "https://volcano-sh.github.io/helm-charts"
 
 social:
   twitter: "https://twitter.com/volcano_sh"
